@@ -1,8 +1,8 @@
-House Price Prediction Using Machine Learning
+## House Price Prediction Using Machine Learning
 
 A Machine Learning project that predicts median house values using the **California Housing Dataset**. This project implements Linear Regression, Scaled Linear Regression, and Random Forest Regression and compares their performance using evaluation metrics.
 
- Project Overview
+## Project Overview
 
 The main objective of this project is to build and evaluate regression models that estimate house values based on housing and geographical features.
 
@@ -14,7 +14,7 @@ The project follows a complete Machine Learning workflow, including:
 - Model evaluation and comparison
 - Data visualization
 
- Dataset Description
+## Dataset Description
 
 **Dataset:** California Housing Dataset  
 **Source:** Scikit-learn
@@ -38,7 +38,7 @@ The project follows a complete Machine Learning workflow, including:
 
 The target variable `MedHouseVal` represents median house value in units of $100,000.
 
-  Technologies Used
+## Technologies Used
 
 - **Python** – Programming language
 - **Jupyter Notebook** – Development environment
@@ -124,7 +124,7 @@ jupyter notebook
 
 Open `task1_ml_linear_regression.ipynb` and execute the cells sequentially.
 
- Future Improvements
+## Future Improvements
 
 - Hyperparameter tuning for better model performance.
 - Cross-validation for reliable evaluation.
@@ -132,14 +132,14 @@ Open `task1_ml_linear_regression.ipynb` and execute the cells sequentially.
 - Investigation of unusual observations and prediction errors.
 - Development of a web application for house price prediction.
 
- Internship Information
+## Internship Information
 
 **Organization:** Maincrafts  
 **Domain:** Artificial Intelligence and Machine Learning  
 **Task:** Task 1 – House Price Prediction  
 **College:** Malla Reddy University
 
-  Author
+## Author
 
 **T. Sathwika**
 
