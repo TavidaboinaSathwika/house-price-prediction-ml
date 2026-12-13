@@ -38,7 +38,7 @@ The project follows a complete Machine Learning workflow, including:
 
 The target variable `MedHouseVal` represents median house value in units of $100,000.
 
- 🛠️ Technologies Used
+  Technologies Used
 
 - **Python** – Programming language
 - **Jupyter Notebook** – Development environment
