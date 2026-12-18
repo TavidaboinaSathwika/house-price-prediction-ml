@@ -89,7 +89,7 @@ Step 4: Start Jupyter Notebook
 
 jupyter notebook
 
-Step 5: Run the Notebook
+Step 5: Run the Notebook.
 
 Open task1_ml_linear_regression.ipynb and execute the cells sequentially.
 
